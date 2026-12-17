@@ -1,0 +1,4 @@
+display_name: Product Taste Reviewer
+short_description: Review product taste as user, technical, and business judgment.
+default_prompt: 'Review this product, feature, or design decision through product
+  taste: what to see, rank, drop, and validate.'

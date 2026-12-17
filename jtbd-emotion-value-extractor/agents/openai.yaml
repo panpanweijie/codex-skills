@@ -1,0 +1,4 @@
+display_name: JTBD Emotion Value Extractor
+short_description: Extract jobs, barriers, benefits, proof, and emotional value.
+default_prompt: Extract JTBD, ABR/FABE, decision factors, and emotional value from
+  this user or product material.

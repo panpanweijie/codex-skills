@@ -1,0 +1,4 @@
+display_name: Product Definition Reviewer
+short_description: Review whether research became a real product definition.
+default_prompt: Review this product definition and identify research/product/business
+  assumption gaps.

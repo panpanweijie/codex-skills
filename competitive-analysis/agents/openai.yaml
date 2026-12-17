@@ -1,0 +1,4 @@
+interface:
+  display_name: "竞品分析"
+  short_description: "以可追溯证据完成横纵竞品分析和反幻觉质量核验"
+  default_prompt: "使用 $competitive-analysis 对目标产品进行证据驱动的竞品分析。"

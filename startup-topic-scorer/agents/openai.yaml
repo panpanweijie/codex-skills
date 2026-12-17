@@ -1,0 +1,4 @@
+display_name: Startup Topic Scorer
+short_description: Score AI startup topics and decide whether to track or build.
+default_prompt: Score this AI startup topic or product opportunity and recommend track,
+  test, or drop.

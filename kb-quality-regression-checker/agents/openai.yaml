@@ -1,0 +1,5 @@
+display_name: KB Quality Regression Checker
+short_description: Check knowledge-base links, indexes, duplicates, freshness, and
+  sync integrity.
+default_prompt: Run a knowledge-base quality regression check for the recent changes
+  and report issues with fixes.

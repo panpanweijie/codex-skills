@@ -1,0 +1,4 @@
+display_name: Skill to Codex Converter
+short_description: Convert knowledge workflows into Codex skills.
+default_prompt: Convert this reusable workflow into a Codex skill with trigger rules,
+  steps, outputs, and validation checks.

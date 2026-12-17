@@ -1,0 +1,4 @@
+display_name: Lean Product Decision
+short_description: Make reversible product decisions with validation and review.
+default_prompt: Use lean product decision rules to decide whether and how to proceed
+  with this product choice.

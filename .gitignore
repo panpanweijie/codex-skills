@@ -1,0 +1,16 @@
+# 缓存与系统文件
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# 本地密钥与环境（不应入库）
+.env
+.env.*
+*.key
+secrets/
+
+# 临时文件
+*.tmp
+*.log

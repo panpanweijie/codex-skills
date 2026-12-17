@@ -1,0 +1,7 @@
+interface:
+  display_name: "Subagent Driven Development"
+  short_description: "Coordinate multi-agent plan execution"
+
+policy:
+  allow_implicit_invocation: true
+

@@ -1,0 +1,4 @@
+display_name: Product House Builder
+short_description: Build positioning, mind, benefit, and proof into a product house.
+default_prompt: Use the product house model to clarify this product positioning, user
+  mind, benefits, proof, and messaging.

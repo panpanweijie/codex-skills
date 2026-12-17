@@ -1,0 +1,4 @@
+display_name: Product Manager Skill
+short_description: Run PM discovery, definition, strategy, PRD, and AI product checks.
+default_prompt: Use the product-manager-skill workflow to evaluate this product idea
+  and produce a product definition with assumptions, validation, and next steps.

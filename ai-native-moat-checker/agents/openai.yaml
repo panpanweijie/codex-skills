@@ -1,0 +1,4 @@
+display_name: AI Native Moat Checker
+short_description: Score AI products and startup ideas for durable moat evidence.
+default_prompt: Evaluate this AI product or startup idea for AI-native moat strength
+  and evidence gaps.

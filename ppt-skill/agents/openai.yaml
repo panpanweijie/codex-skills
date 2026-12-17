@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT Skill"
+  short_description: "生成可编辑、可交付的 PowerPoint 汇报稿。"
+  default_prompt: "Use $ppt-skill to turn this material into an editable, delivery-ready PPTX with action-title slides and speaker notes."

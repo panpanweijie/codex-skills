@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Desktop Diagnostics"
+  short_description: "Diagnose Codex Desktop, CLI, remote, and local state issues"
+  default_prompt: "Diagnose this Codex Desktop or CLI problem. Inspect local Codex state first, avoid destructive changes, and give me the likely cause plus exact verification steps."

@@ -1,0 +1,4 @@
+display_name: AI Product Tech Selection
+short_description: Create auditable AI technology selection decisions.
+default_prompt: Create an AI product technology selection decision record for this
+  scenario, including constraints, candidates, evals, risks, and rollback.
